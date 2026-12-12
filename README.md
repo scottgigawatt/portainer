@@ -26,6 +26,11 @@
 
 # 🚢 Portainer for Synology
 
+> [!IMPORTANT]
+> **This standalone repository is deprecated.** Follow the [Plundarr setup guide](https://github.com/scottgigawatt/plundarr/blob/main/docs/setup.md#generate-a-deployment) and select the `portainer` preset in Maraudarr.
+>
+> See the [Portainer deployment guide](https://github.com/scottgigawatt/plundarr/blob/main/docs/project-guides/portainer.md) for configuration details and the [preset examples](https://github.com/scottgigawatt/plundarr/tree/main/examples/presets/portainer) for the generated Compose and environment references.
+
 ## ⚓ Dock Overview
 
 This repository provides a streamlined Docker Compose setup for deploying Portainer on Synology NAS, giving you helm control over your Docker containers with a clean and intuitive web interface.
