@@ -1,5 +1,8 @@
 # 📁 Portainer Data Directory
 
+> [!IMPORTANT]
+> **The standalone Portainer repository is deprecated.** Use the `portainer` preset in Plundarr and see the [Portainer data and configuration notes](https://github.com/scottgigawatt/plundarr/blob/main/docker/services/portainer/config/README.md).
+
 The `data` directory serves as the `/data` directory for the Portainer container. It will automatically be used for Portainer's configuration and persistent data storage as specified by the Docker Compose configuration.
 
 ## ⚙️ Setup and Configuration
